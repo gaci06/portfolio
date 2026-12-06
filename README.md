@@ -5,7 +5,7 @@ Sitio estático en HTML, CSS y JavaScript, sin dependencias ni paso de compilaci
 ## Qué falta por completar (busca `TODO` en index.html)
 
 1. **Stack de AEAB**: cambia la etiqueta `[stack]` por las tecnologías reales.
-2. **Capturas** en `img/`, con **datos inventados** (ni nombres reales del equipo ni tus cuentas):
+2. **Capturas** en `public/img/`, con **datos inventados** (ni nombres reales del equipo ni tus cuentas):
    - `img/aeab.png`: rankings o «7 ideal» de AEAB
    - `img/panel.png`: pantalla Hoy del Panel (formato vertical de móvil)
    - `img/ajedrez.png`: el analizador con una partida
@@ -15,23 +15,19 @@ Sitio estático en HTML, CSS y JavaScript, sin dependencias ni paso de compilaci
 
 ## Verlo en local
 
-Abre `index.html` en el navegador. Si lo prefieres, sírvelo con:
+Abre `public/index.html` en el navegador. Si lo prefieres, sírvelo con:
 
 ```
-npx serve .
+npx serve public
 ```
 
-## Desplegar en Cloudflare Pages
+## Estructura
 
-1. Crea un repo público `gaci06/portfolio` y sube esta carpeta:
-   ```
-   git init
-   git add .
-   git commit -m "Primera versión del portfolio"
-   git branch -M main
-   git remote add origin https://github.com/gaci06/portfolio.git
-   git push -u origin main
-   ```
-2. En Cloudflare: Workers & Pages → Create → Pages → Connect to Git → elige `portfolio`.
-3. Framework preset: **None**. Build command: *(vacío)*. Build output directory: `/`.
-4. Quedará en `https://<nombre>.pages.dev`. Si compras un dominio, lo añades en Custom domains.
+- `public/`: la web (index.html, styles.css, main.js y las capturas en public/img/)
+- `wrangler.jsonc`: le dice a Cloudflare que sirva `public/` como sitio estático
+
+## Desplegar en Cloudflare (Workers)
+
+Workers & Pages → Create application → From Git repository → GitHub → `gaci06/portfolio`.
+Build command: vacío. Deploy command: `npx wrangler deploy`.
+Cada `git push` a `main` vuelve a desplegar la web.
