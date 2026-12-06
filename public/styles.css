@@ -91,6 +91,18 @@ section { padding: 96px 0; border-bottom: 1px solid var(--line); }
 .links a { color: var(--accent); font-weight: 600; }
 .links a:hover { text-decoration: underline; }
 
+/* Probar la demo con un usuario */
+.try { margin-top: 24px; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.try label { display: block; font-weight: 600; margin-bottom: 10px; }
+.try-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.try input {
+  flex: 1; min-width: 180px; padding: 11px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit;
+}
+.try input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.try button { cursor: pointer; font: inherit; font-weight: 600; }
+.try-hint { margin-top: 10px; font-size: .85rem; color: var(--muted); }
+
 /* Huecos para capturas */
 .shot {
   aspect-ratio: 4 / 3; border-radius: var(--radius);

@@ -54,14 +54,19 @@
             <li><strong>«7 ideal»:</strong> la app prueba varias formaciones y se queda con la mejor según la eficiencia de los jugadores.</li>
             <li><strong>Roles y permisos:</strong> administrador, entrenador, jugador y aficionado, cada uno con su propia vista.</li>
             <li><strong>Para la afición:</strong> pueden elegir jugadores favoritos, mandarles «birras» de apoyo cada jornada y subir fotos del equipo.</li>
-            <li><strong>Distribución:</strong> la web se instala como PWA en el móvil y el APK va firmado con clave propia; las copias de datos pasan del móvil a la web.</li>
+            <li><strong>Arquitectura:</strong> el mismo código en JavaScript genera la app Android con Capacitor, que guarda los datos sin conexión en IndexedDB, y la web PWA. La web tiene su API en Cloudflare Pages Functions, la base de datos en D1 con migraciones SQL y las fotos en R2.</li>
+            <li><strong>Automatización:</strong> GitHub Actions pasa los tests en cada push y actualiza la clasificación de la liga cada semana sin intervención manual.</li>
           </ul>
-          <!-- TODO: completa con el stack real de AEAB (framework web, base de datos, lenguaje del APK) -->
           <ul class="stack">
-            <li>Cloudflare Pages</li>
-            <li>PWA</li>
-            <li>Android</li>
-            <li class="todo">[stack]</li>
+            <li>JavaScript</li>
+            <li>Vite</li>
+            <li>Capacitor</li>
+            <li>Dexie / IndexedDB</li>
+            <li>Cloudflare Pages Functions</li>
+            <li>D1 (SQL)</li>
+            <li>R2</li>
+            <li>Google Sign-In</li>
+            <li>GitHub Actions</li>
           </ul>
           <p class="note">Código privado: contiene datos reales del equipo. Puedo enseñarlo en una entrevista.</p>
         </div>
@@ -105,24 +110,36 @@
           <p class="tag">Web · Código abierto</p>
           <h3>Analizador de ajedrez</h3>
           <p class="summary">
-            Descarga mis partidas de Chess.com y las analiza con el motor Stockfish para encontrar mis errores
-            y entender cómo funciona un motor de ajedrez por dentro.
+            Descarga mis partidas de Chess.com, las analiza con Stockfish dentro del propio navegador
+            y me entrena con las posiciones en las que me equivoqué.
           </p>
           <ul class="points">
-            <li><strong>Datos:</strong> obtiene las partidas de un usuario desde Chess.com.</li>
-            <li><strong>Análisis:</strong> evalúa cada jugada con Stockfish.</li>
-            <li><strong>Interfaz:</strong> tablero visual para repasar cada partida jugada a jugada.</li>
+            <li><strong>Visor:</strong> tablero, barra de evaluación y gráfica de toda la partida, con la evaluación de cada jugada.</li>
+            <li><strong>Errores:</strong> marca imprecisiones, errores y errores graves según cuánto baja la probabilidad de ganar, muestra la jugada buena y deduce qué tipo de fallo fue.</li>
+            <li><strong>Estadísticas:</strong> errores por fase de la partida y por tiempo en el reloj, ventajas desperdiciadas y remontadas, y aperturas por color.</li>
+            <li><strong>Entrenamiento:</strong> puzzles creados a partir de mis propios errores, validados con Stockfish y retirados cuando ya los domino.</li>
+            <li><strong>Técnica:</strong> Stockfish compilado a WebAssembly en un Web Worker con el protocolo UCI, un proxy para la API de Chess.com (CORS) y una caché del análisis en el navegador.</li>
           </ul>
           <ul class="stack">
             <li>TypeScript</li>
             <li>Vite</li>
-            <li>Stockfish</li>
+            <li>Stockfish (WASM)</li>
+            <li>chess.js</li>
+            <li>Web Workers</li>
             <li>GPL-3.0</li>
           </ul>
           <div class="links">
             <a href="https://github.com/gaci06/analizador-ajedrez" target="_blank" rel="noopener">Ver código →</a>
-            <!-- TODO: si lo despliegas, añade aquí <a href="https://...">Probar demo →</a> -->
+            <a href="https://analizador-ajedrez-69s.pages.dev/" target="_blank" rel="noopener">Probar demo →</a>
           </div>
+          <form class="try" action="https://analizador-ajedrez-69s.pages.dev/" method="get" target="_blank">
+            <label for="chess-user">Pruébalo con tus partidas de Chess.com</label>
+            <div class="try-row">
+              <input id="chess-user" name="user" type="text" placeholder="Tu usuario de Chess.com" autocomplete="off" required>
+              <button class="btn primary" type="submit">Analizar</button>
+            </div>
+            <p class="try-hint">También puedes subir o pegar un PGN dentro de la demo.</p>
+          </form>
         </div>
         <figure class="shot" data-label="Captura del analizador">
           <!-- TODO: sustituir por <img src="img/ajedrez.png" alt="Análisis de una partida"> -->
@@ -152,7 +169,7 @@
       </div>
       <h4 class="skills-title">Tecnologías con las que he trabajado</h4>
       <ul class="stack big">
-        <li>TypeScript</li><li>Java</li><li>Kotlin</li><li>Android</li><li>Vite</li>
+        <li>TypeScript</li><li>Java</li><li>Kotlin</li><li>Android</li><li>Capacitor</li><li>Cloudflare D1</li><li>Vite</li>
         <li>Bootstrap</li><li>WordPress</li><li>Elementor</li><li>N8N</li>
         <li>Postman</li><li>GitHub Actions</li><li>Cloudflare Pages</li>
       </ul>
