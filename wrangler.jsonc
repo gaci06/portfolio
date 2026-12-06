@@ -3,6 +3,11 @@
   "name": "portfolio",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
+  // Dominio propio: Cloudflare crea el DNS y el certificado al desplegar
+  "routes": [
+    { "pattern": "gonzalogacimartin.dev", "custom_domain": true },
+    { "pattern": "www.gonzalogacimartin.dev", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public"
   }
