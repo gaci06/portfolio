@@ -2,6 +2,7 @@
   // Sitio estático servido como Worker de Cloudflare
   "name": "portfolio",
   "compatibility_date": "2025-09-01",
+  "workers_dev": true,
   "assets": {
     "directory": "./public"
   }
