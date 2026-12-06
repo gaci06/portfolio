@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gonzalo · Desarrollador web y móvil</title>
+  <meta name="description" content="Portfolio de Gonzalo, desarrollador web y Android en Madrid. Proyectos: AEAB, Panel personal y analizador de ajedrez.">
+  <meta property="og:title" content="Gonzalo · Desarrollador web y móvil">
+  <meta property="og:description" content="Apps web y Android que uso y mantengo a diario.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">gaci<span>06</span></a>
+    <nav>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ INICIO ============ -->
+    <section id="inicio" class="hero">
+      <p class="eyebrow">Madrid · Desarrollador web y Android</p>
+      <h1>Hola, soy Gonzalo.<br><span>Construyo apps que la gente usa de verdad.</span></h1>
+      <p class="lead">
+        Estudio el Grado en Computación e Inteligencia Artificial en la Universidad Alfonso X el Sabio,
+        después del CFGS de Desarrollo de Aplicaciones Web. Trabajo en web, apps Android y automatización con IA.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos">
+      <h2 class="section-title"><span>01</span> Proyectos</h2>
+
+      <!-- AEAB -->
+      <article class="project">
+        <div class="project-text">
+          <p class="tag">Web PWA + app Android · En producción</p>
+          <h3>AEAB</h3>
+          <p class="summary">
+            La herramienta que uso para gestionar las estadísticas y las convocatorias de mi equipo de fútbol 7.
+            Durante el partido apunto los datos en directo desde una app Android, y después los subo a una web que consultan
+            jugadores, entrenadores y aficionados.
+          </p>
+          <ul class="points">
+            <li><strong>Registro en directo:</strong> alineación, cambios, tiempo de juego, goles, pases clave, recuperaciones, penaltis y córneres.</li>
+            <li><strong>Métricas propias:</strong> un coeficiente de eficiencia por jugador, ajustado a la posición en la que juega, que alimenta los rankings y la probabilidad de ser titular.</li>
+            <li><strong>«7 ideal»:</strong> la app prueba varias formaciones y se queda con la mejor según la eficiencia de los jugadores.</li>
+            <li><strong>Roles y permisos:</strong> administrador, entrenador, jugador y aficionado, cada uno con su propia vista.</li>
+            <li><strong>Para la afición:</strong> pueden elegir jugadores favoritos, mandarles «birras» de apoyo cada jornada y subir fotos del equipo.</li>
+            <li><strong>Distribución:</strong> la web se instala como PWA en el móvil y el APK va firmado con clave propia; las copias de datos pasan del móvil a la web.</li>
+          </ul>
+          <!-- TODO: completa con el stack real de AEAB (framework web, base de datos, lenguaje del APK) -->
+          <ul class="stack">
+            <li>Cloudflare Pages</li>
+            <li>PWA</li>
+            <li>Android</li>
+            <li class="todo">[stack]</li>
+          </ul>
+          <p class="note">Código privado: contiene datos reales del equipo. Puedo enseñarlo en una entrevista.</p>
+        </div>
+        <figure class="shot" data-label="Captura de AEAB con datos de demo">
+          <!-- TODO: sustituir por <img src="img/aeab.png" alt="Rankings de AEAB"> con nombres inventados -->
+        </figure>
+      </article>
+
+      <!-- PANEL -->
+      <article class="project reverse">
+        <div class="project-text">
+          <p class="tag">App Android nativa · Uso diario</p>
+          <h3>Panel personal</h3>
+          <p class="summary">
+            Una app Android con widget que me organiza el día: citas, tareas y dinero en una sola pantalla.
+            La hice porque ninguna app de calendario o de gastos llevaba bien mis horarios fijos ni mi presupuesto entre una nómina y la siguiente.
+          </p>
+          <ul class="points">
+            <li><strong>Agenda:</strong> citas repetidas que se pueden desactivar un día o una semana, pausas por rango de fechas, avisos y resumen cada mañana.</li>
+            <li><strong>Dinero:</strong> gastos fijos automáticos, límite de gasto de una nómina a la siguiente y un objetivo de ahorro con fecha límite.</li>
+            <li><strong>Widget:</strong> enseña las citas de hoy y mañana y el gasto del mes en la pantalla de inicio.</li>
+            <li><strong>Extras:</strong> registro de sueño, correos importantes a partir de las notificaciones de Gmail y un planificador semanal de gimnasio.</li>
+            <li><strong>Calidad:</strong> la lógica de fechas y presupuesto está en funciones puras con tests unitarios, y GitHub Actions los ejecuta en cada push.</li>
+          </ul>
+          <ul class="stack">
+            <li>Kotlin</li>
+            <li>Android Studio</li>
+            <li>Tests unitarios</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <p class="note">Código privado: guarda mis datos personales. Las capturas usan datos inventados.</p>
+        </div>
+        <figure class="shot phone" data-label="Captura del Panel con datos inventados">
+          <!-- TODO: sustituir por <img src="img/panel.png" alt="Pantalla Hoy del Panel"> -->
+        </figure>
+      </article>
+
+      <!-- ANALIZADOR -->
+      <article class="project">
+        <div class="project-text">
+          <p class="tag">Web · Código abierto</p>
+          <h3>Analizador de ajedrez</h3>
+          <p class="summary">
+            Descarga mis partidas de Chess.com y las analiza con el motor Stockfish para encontrar mis errores
+            y entender cómo funciona un motor de ajedrez por dentro.
+          </p>
+          <ul class="points">
+            <li><strong>Datos:</strong> obtiene las partidas de un usuario desde Chess.com.</li>
+            <li><strong>Análisis:</strong> evalúa cada jugada con Stockfish.</li>
+            <li><strong>Interfaz:</strong> tablero visual para repasar cada partida jugada a jugada.</li>
+          </ul>
+          <ul class="stack">
+            <li>TypeScript</li>
+            <li>Vite</li>
+            <li>Stockfish</li>
+            <li>GPL-3.0</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/gaci06/analizador-ajedrez" target="_blank" rel="noopener">Ver código →</a>
+            <!-- TODO: si lo despliegas, añade aquí <a href="https://...">Probar demo →</a> -->
+          </div>
+        </div>
+        <figure class="shot" data-label="Captura del analizador">
+          <!-- TODO: sustituir por <img src="img/ajedrez.png" alt="Análisis de una partida"> -->
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section id="experiencia">
+      <h2 class="section-title"><span>02</span> Experiencia y formación</h2>
+      <div class="grid">
+        <div class="card">
+          <p class="tag">Experiencia</p>
+          <h4>Grupo Oro</h4>
+          <p>Webs con WordPress y Elementor, y automatizaciones con N8N: agentes de IA e integraciones entre APIs.</p>
+        </div>
+        <div class="card">
+          <p class="tag">En curso</p>
+          <h4>Grado en Computación e IA</h4>
+          <p>Universidad Alfonso X el Sabio.</p>
+        </div>
+        <div class="card">
+          <p class="tag">Titulación</p>
+          <h4>CFGS Desarrollo de Aplicaciones Web</h4>
+          <p>Desarrollo web full stack.</p>
+        </div>
+      </div>
+      <h4 class="skills-title">Tecnologías con las que he trabajado</h4>
+      <ul class="stack big">
+        <li>TypeScript</li><li>Java</li><li>Kotlin</li><li>Android</li><li>Vite</li>
+        <li>Bootstrap</li><li>WordPress</li><li>Elementor</li><li>N8N</li>
+        <li>Postman</li><li>GitHub Actions</li><li>Cloudflare Pages</li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="contact">
+      <h2 class="section-title"><span>03</span> Contacto</h2>
+      <p class="lead">¿Hablamos? Busco oportunidades como desarrollador web o móvil.</p>
+      <div class="cta">
+        <!-- TODO: pon tu email y tu URL de LinkedIn -->
+        <a class="btn primary" href="mailto:TU_EMAIL">Escríbeme</a>
+        <a class="btn" href="https://www.linkedin.com/in/TU_PERFIL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Gonzalo · Hecho a mano con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
