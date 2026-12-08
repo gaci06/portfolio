@@ -7,6 +7,10 @@
   <meta name="description" content="Portfolio de Gonzalo Gacimartin, desarrollador web y Android en Madrid: AEAB (estadísticas de fútbol), un Panel personal para Android y un analizador de ajedrez con Stockfish.">
   <link rel="canonical" href="https://gonzalogacimartin.dev/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="https://gonzalogacimartin.dev/">
+  <link rel="alternate" hreflang="en" href="https://gonzalogacimartin.dev/en/">
+  <link rel="alternate" hreflang="fr" href="https://gonzalogacimartin.dev/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://gonzalogacimartin.dev/">
   <meta name="author" content="Gonzalo Gacimartin">
 
   <!-- Vista previa al compartir (LinkedIn, WhatsApp, X…) -->
@@ -44,7 +48,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64fde721ed7e4ecd860613dc866c1ffe"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -58,6 +62,11 @@
     <a class="logo" href="#inicio">gaci06</a>
     <nav class="crumbs" aria-label="Ubicación">
       <span>portfolio</span><span class="sep">/</span><span id="crumb">readme.md</span>
+    </nav>
+    <nav class="lang" aria-label="Idioma">
+      <a href="/" hreflang="es" lang="es" title="Español" aria-current="page">ES</a>
+      <a href="/en/" hreflang="en" lang="en" title="English">EN</a>
+      <a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a>
     </nav>
     <button class="palette-btn" id="palette-btn" aria-haspopup="dialog">
       <span>Ir a…</span><kbd>Ctrl</kbd><kbd>K</kbd>
@@ -143,7 +152,7 @@
             <div><dt>Afición</dt><dd>Jugadores favoritos, «birras» de apoyo cada jornada y una galería de fotos del equipo.</dd></div>
           </dl>
           <figure class="shot">
-            <img src="img/aeab-7-ideal-futbol.webp" width="625" height="468" loading="lazy" decoding="async"
+            <img src="/img/aeab-7-ideal-futbol.webp" width="625" height="468" loading="lazy" decoding="async"
                  alt="Pantalla «7 ideal» de AEAB: alineación de fútbol 7 en formación 2-4 con la eficiencia de cada jugador y su posición">
             <figcaption>El «7 ideal» elige la mejor formación según la eficiencia de la temporada. Nombres cambiados.</figcaption>
           </figure>
@@ -197,9 +206,9 @@
           </dl>
           <figure class="shot duo">
             <div class="duo-imgs">
-              <img src="img/panel-personal-hoy.webp" width="630" height="1310" loading="lazy" decoding="async"
+              <img src="/img/panel-personal-hoy.webp" width="630" height="1310" loading="lazy" decoding="async"
                    alt="Pantalla «Tu día» del Panel personal en Android: citas de hoy y mañana, próximas tareas y dinero restante del periodo de nómina">
-              <img src="img/panel-personal-calendario.webp" width="1057" height="1560" loading="lazy" decoding="async"
+              <img src="/img/panel-personal-calendario.webp" width="1057" height="1560" loading="lazy" decoding="async"
                    alt="Vista de calendario mensual del Panel personal con citas repetidas de gimnasio, clases y partidos">
             </div>
             <figcaption>Resumen del día y calendario del mes. Cantidades y citas cambiadas.</figcaption>
@@ -248,7 +257,7 @@
             <div><dt>Técnica</dt><dd>Stockfish en WebAssembly dentro de un Web Worker (protocolo UCI), proxy a la API de Chess.com y caché del análisis en el navegador.</dd></div>
           </dl>
           <figure class="shot">
-            <img src="img/analizador-ajedrez-partida.webp" width="1110" height="965" loading="lazy" decoding="async"
+            <img src="/img/analizador-ajedrez-partida.webp" width="1110" height="965" loading="lazy" decoding="async"
                  alt="Analizador de ajedrez mostrando una partida rápida de Chess.com con el tablero, la evaluación de Stockfish, el recuento de errores de cada jugador y la gráfica de la partida">
             <figcaption>Una partida real analizada a profundidad 12: errores de cada bando y gráfica de evaluación.</figcaption>
           </figure>
@@ -326,6 +335,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="main.js"></script>
+  <script src="/main.js"></script>
 </body>
 </html>

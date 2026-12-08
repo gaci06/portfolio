@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gonzalo Gacimartin, développeur web et Android</title>
+  <meta name="description" content="Portfolio de Gonzalo Gacimartin, développeur web et Android à Madrid : AEAB (statistiques de football), un tableau de bord personnel pour Android et un analyseur d’échecs avec Stockfish.">
+  <link rel="canonical" href="https://gonzalogacimartin.dev/fr/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="https://gonzalogacimartin.dev/">
+  <link rel="alternate" hreflang="en" href="https://gonzalogacimartin.dev/en/">
+  <link rel="alternate" hreflang="fr" href="https://gonzalogacimartin.dev/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://gonzalogacimartin.dev/">
+  <meta name="author" content="Gonzalo Gacimartin">
+
+  <!-- Aperçu au partage (LinkedIn, WhatsApp, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Gonzalo Gacimartin">
+  <meta property="og:url" content="https://gonzalogacimartin.dev/fr/">
+  <meta property="og:title" content="Gonzalo Gacimartin, développeur web et Android">
+  <meta property="og:description" content="Des applications web et Android que j’utilise et maintiens au quotidien : AEAB, un tableau de bord personnel et un analyseur d’échecs avec démo.">
+  <meta property="og:image" content="https://gonzalogacimartin.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gonzalo Gacimartin, développeur web et Android à Madrid, avec des captures de l’analyseur d’échecs et du tableau de bord personnel">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Données structurées : propriétaire du site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gonzalo Gacimartin",
+    "url": "https://gonzalogacimartin.dev/fr/",
+    "image": "https://gonzalogacimartin.dev/og-image.png",
+    "jobTitle": "Développeur web et Android",
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Université Alfonso X el Sabio" },
+    "knowsAbout": ["Développement web", "Android", "TypeScript", "JavaScript", "Kotlin", "Python", "R", "Power BI", "SQL", "Cloudflare", "Intelligence artificielle"],
+    "sameAs": [
+      "https://github.com/gaci06",
+      "https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/"
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#11151d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64fde721ed7e4ecd860613dc866c1ffe"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a class="skip" href="#contenido">Aller au contenu</a>
+
+  <!-- Barre supérieure -->
+  <header class="topbar">
+    <button class="menu-btn" id="menu-btn" aria-label="Ouvrir la navigation" aria-expanded="false" aria-controls="sidebar">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="logo" href="#inicio">gaci06</a>
+    <nav class="crumbs" aria-label="Emplacement">
+      <span>portfolio</span><span class="sep">/</span><span id="crumb">readme.md</span>
+    </nav>
+    <nav class="lang" aria-label="Langue">
+      <a href="/" hreflang="es" lang="es" title="Español">ES</a>
+      <a href="/en/" hreflang="en" lang="en" title="English">EN</a>
+      <a href="/fr/" hreflang="fr" lang="fr" title="Français" aria-current="page">FR</a>
+    </nav>
+    <button class="palette-btn" id="palette-btn" aria-haspopup="dialog">
+      <span>Aller à…</span><kbd>Ctrl</kbd><kbd>K</kbd>
+    </button>
+  </header>
+
+  <div class="layout">
+    <!-- Explorateur -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigation">
+      <p class="tree-title">Explorateur</p>
+      <ul class="tree">
+        <li><a href="#inicio" data-section="inicio"><span class="ico">#</span>readme.md</a></li>
+        <li class="folder">
+          <span class="folder-name">projets/</span>
+          <ul>
+            <li><a href="#aeab" data-section="aeab" style="--c: var(--aeab)"><span class="dot"></span>aeab</a></li>
+            <li><a href="#panel" data-section="panel" style="--c: var(--panel)"><span class="dot"></span>tableau-de-bord</a></li>
+            <li><a href="#analizador" data-section="analizador" style="--c: var(--chess)"><span class="dot"></span>analyseur-echecs</a></li>
+          </ul>
+        </li>
+        <li><a href="#experiencia" data-section="experiencia"><span class="ico">~</span>experience.md</a></li>
+        <li><a href="#contacto" data-section="contacto"><span class="ico">@</span>contact.md</a></li>
+      </ul>
+      <div class="side-links">
+        <a href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <main id="contenido">
+      <!-- ============ ACCUEIL ============ -->
+      <section id="inicio" class="hero" data-file="readme.md">
+        <p class="prompt"><span class="ps">~/gaci06</span> <span class="cmd" id="typed">cat readme.md</span><span class="caret" aria-hidden="true"></span></p>
+        <h1>Gonzalo Gacimartin</h1>
+        <p class="role">Développeur logiciel · web et Android · Madrid</p>
+        <p class="lead">
+          Je crée des outils que j’utilise vraiment : l’application qui gère les statistiques de mon équipe de football,
+          celle qui organise mes journées et mon budget, et un analyseur pour progresser aux échecs.
+          J’étudie l’informatique et l’intelligence artificielle (licence) à l’Université Alfonso X el Sabio.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#aeab">Voir les projets</a>
+          <a class="btn" href="https://analizador-ajedrez-69s.pages.dev/" target="_blank" rel="noopener">Essayer une démo</a>
+          <a class="btn ghost" href="#contacto">Contact</a>
+          <a class="btn ghost" href="/Gonzalo-Gacimartin-CV-FR.pdf" download>Télécharger le CV</a>
+        </div>
+
+        <ul class="index" aria-label="Projets">
+          <li style="--c: var(--aeab)">
+            <a href="#aeab"><span class="dot"></span><strong>AEAB</strong><span>Statistiques de football, web et Android, en service</span></a>
+          </li>
+          <li style="--c: var(--panel)">
+            <a href="#panel"><span class="dot"></span><strong>Tableau de bord personnel</strong><span>Agenda et budget, Android natif, en service</span></a>
+          </li>
+          <li style="--c: var(--chess)">
+            <a href="#analizador"><span class="dot"></span><strong>Analyseur d’échecs</strong><span>Chess.com et Stockfish, démo publique</span></a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ AEAB ============ -->
+      <section id="aeab" class="project" data-file="projets/aeab" style="--c: var(--aeab)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">PWA web et application Android, en production</p>
+            <h2>AEAB</h2>
+          </div>
+          <p class="p-status">Code privé : il contient les vraies données de l’équipe. Je le présente volontiers en entretien.</p>
+        </header>
+
+        <p class="p-summary">
+          Je l’utilise pour les statistiques et les convocations de mon équipe de foot à 7. Pendant le match, je saisis les données en direct
+          sur mon téléphone, hors connexion ; ensuite je les envoie vers un site consulté par les joueurs, les entraîneurs et les supporters.
+        </p>
+
+        <div class="p-grid">
+          <dl class="features">
+            <div><dt>Saisie en direct</dt><dd>Composition, remplacements, temps de jeu, buts, passes décisives, récupérations, penalties et corners.</dd></div>
+            <div><dt>Indicateurs maison</dt><dd>Un indice d’efficacité par joueur, ajusté à son poste, qui alimente les classements et la probabilité d’être titulaire.</dd></div>
+            <div><dt>« 7 idéal »</dt><dd>Teste plusieurs dispositifs et choisit le meilleur selon l’efficacité des joueurs.</dd></div>
+            <div><dt>Rôles</dt><dd>Administrateur, entraîneur, joueur et supporter, chacun avec sa vue et ses permissions.</dd></div>
+            <div><dt>Supporters</dt><dd>Joueurs favoris, des « bières » de soutien à chaque journée et une galerie photo de l’équipe.</dd></div>
+          </dl>
+          <figure class="shot">
+            <img src="/img/aeab-7-ideal-futbol.webp" width="625" height="468" loading="lazy" decoding="async"
+                 alt="Écran « 7 idéal » d’AEAB : composition de foot à 7 en 2-4 avec l’efficacité et le poste de chaque joueur">
+            <figcaption>Le « 7 idéal » choisit le meilleur dispositif selon l’efficacité de la saison. Noms modifiés.</figcaption>
+          </figure>
+        </div>
+
+        <div class="arch" aria-label="Architecture d’AEAB">
+          <p class="arch-title">Architecture</p>
+          <div class="arch-flow">
+            <div class="node"><strong>Application Android</strong><span>Capacitor + Vite</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node"><strong>Données hors connexion</strong><span>Dexie / IndexedDB</span></div>
+            <div class="edge" aria-hidden="true"><em>synchro</em></div>
+            <div class="node"><strong>API</strong><span>Cloudflare Pages Functions</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node split"><strong>D1</strong><span>SQL avec migrations</span><strong>R2</strong><span>photos</span></div>
+          </div>
+          <div class="arch-foot">
+            <span><strong>PWA web</strong> installable, même code JavaScript</span>
+            <span><strong>Google Sign-In</strong> pour les comptes</span>
+            <span><strong>GitHub Actions</strong> lance les tests à chaque push et met à jour le championnat chaque semaine</span>
+          </div>
+        </div>
+
+        <ul class="stack">
+          <li>JavaScript</li><li>Vite</li><li>Capacitor</li><li>IndexedDB</li><li>Cloudflare Pages Functions</li><li>D1</li><li>R2</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <!-- ============ PANEL ============ -->
+      <section id="panel" class="project" data-file="projets/tableau-de-bord" style="--c: var(--panel)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Application Android native, usage quotidien</p>
+            <h2>Tableau de bord personnel</h2>
+          </div>
+          <p class="p-status">Code privé : il contient mes données personnelles. Les captures utilisent des données fictives.</p>
+        </header>
+
+        <p class="p-summary">
+          Une application avec widget qui réunit rendez-vous, tâches et budget sur un seul écran. Je l’ai créée parce qu’aucune application
+          d’agenda ou de dépenses ne gérait bien mes horaires fixes ni un budget qui va d’une paie à la suivante.
+        </p>
+
+        <div class="p-grid phone">
+          <dl class="features">
+            <div><dt>Agenda</dt><dd>Rendez-vous récurrents désactivables pour un jour ou une semaine, pauses par dates, rappels et résumé chaque matin.</dd></div>
+            <div><dt>Budget</dt><dd>Dépenses fixes automatiques, plafond de dépenses par période de paie et objectif d’épargne daté.</dd></div>
+            <div><dt>Widget</dt><dd>Rendez-vous du jour et du lendemain et dépenses du mois sur l’écran d’accueil.</dd></div>
+            <div><dt>Extras</dt><dd>Suivi du sommeil, e-mails importants repérés dans les notifications et un planning hebdomadaire de salle de sport.</dd></div>
+            <div><dt>Qualité</dt><dd>La logique de dates et de budget est écrite en fonctions pures avec tests unitaires ; GitHub Actions les exécute à chaque push.</dd></div>
+          </dl>
+          <figure class="shot duo">
+            <div class="duo-imgs">
+              <img src="/img/panel-personal-hoy.webp" width="630" height="1310" loading="lazy" decoding="async"
+                   alt="Écran « Ta journée » du tableau de bord sur Android : rendez-vous du jour et du lendemain, prochaines tâches et budget restant sur la période de paie">
+              <img src="/img/panel-personal-calendario.webp" width="1057" height="1560" loading="lazy" decoding="async"
+                   alt="Vue mensuelle du tableau de bord avec des rendez-vous récurrents de sport, de cours et de matchs">
+            </div>
+            <figcaption>Résumé du jour et calendrier du mois. Montants et rendez-vous modifiés.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="stack">
+          <li>Kotlin</li><li>Android</li><li>Widgets</li><li>Tests unitaires</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <!-- ============ ANALYSEUR ============ -->
+      <section id="analizador" class="project" data-file="projets/analyseur-echecs" style="--c: var(--chess)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Web, open source (GPL-3.0)</p>
+            <h2>Analyseur d’échecs</h2>
+          </div>
+          <div class="p-links">
+            <a class="btn primary" href="https://analizador-ajedrez-69s.pages.dev/" target="_blank" rel="noopener">Ouvrir la démo</a>
+            <a class="btn" href="https://github.com/gaci06/analizador-ajedrez" target="_blank" rel="noopener">Voir le code</a>
+          </div>
+        </header>
+
+        <p class="p-summary">
+          Télécharge vos parties Chess.com, les analyse avec Stockfish directement dans le navigateur et vous entraîne sur les positions
+          où vous vous êtes trompé.
+        </p>
+
+        <form class="try" action="https://analizador-ajedrez-69s.pages.dev/" method="get" target="_blank">
+          <label for="chess-user">Essayez avec vos parties</label>
+          <div class="try-row">
+            <span class="try-prefix" aria-hidden="true">chess.com/member/</span>
+            <input id="chess-user" name="user" type="text" placeholder="votre_pseudo" autocomplete="off" spellcheck="false" required>
+            <button class="btn primary" type="submit">Analyser</button>
+          </div>
+          <p class="try-hint">La démo s’ouvre avec vos parties chargées (interface en espagnol). Vous pouvez aussi importer ou coller un PGN.</p>
+        </form>
+
+        <div class="p-grid">
+          <dl class="features">
+            <div><dt>Visionneuse</dt><dd>Échiquier, barre d’évaluation et graphique de toute la partie.</dd></div>
+            <div><dt>Erreurs</dt><dd>Signale imprécisions et gaffes selon la baisse de la probabilité de gain, montre le bon coup et identifie le type d’erreur.</dd></div>
+            <div><dt>Statistiques</dt><dd>Erreurs par phase et par temps à la pendule, avantages gâchés, remontées et ouvertures par couleur.</dd></div>
+            <div><dt>Entraînement</dt><dd>Des exercices créés à partir de vos propres erreurs, validés par Stockfish et retirés une fois maîtrisés.</dd></div>
+            <div><dt>Technique</dt><dd>Stockfish en WebAssembly dans un Web Worker (protocole UCI), proxy vers l’API Chess.com et cache de l’analyse dans le navigateur.</dd></div>
+          </dl>
+          <figure class="shot">
+            <img src="/img/analizador-ajedrez-partida.webp" width="1110" height="965" loading="lazy" decoding="async"
+                 alt="Analyseur d’échecs affichant une partie rapide Chess.com avec l’échiquier, l’évaluation de Stockfish, le nombre d’erreurs de chaque joueur et le graphique de la partie">
+            <figcaption>Une vraie partie analysée à la profondeur 12 : erreurs de chaque camp et graphique d’évaluation.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="stack">
+          <li>TypeScript</li><li>Vite</li><li>Stockfish (WASM)</li><li>chess.js</li><li>Web Workers</li><li>Cloudflare Pages</li>
+        </ul>
+      </section>
+
+      <!-- ============ EXPÉRIENCE ============ -->
+      <section id="experiencia" class="plain" data-file="experience.md">
+        <h2>Expérience et formation</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">sept. 2023 – juin 2025</p>
+            <h3>CFGS Développement d’applications web (niveau BTS)</h3>
+            <p>CEU San Pablo, Madrid. Développement web full stack.</p>
+          </li>
+          <li>
+            <p class="when">févr. – juil. 2025 · stage (févr.–mai), puis contrat (juin–juil.)</p>
+            <h3>Développeur web · Grupo Oro</h3>
+            <p>Sites avec WordPress et Elementor, et automatisations avec N8N : agents d’IA et intégrations entre API.</p>
+          </li>
+          <li class="now">
+            <p class="when">sept. 2025 – aujourd’hui</p>
+            <h3>Licence (Grado) en informatique et intelligence artificielle</h3>
+            <p>Université Alfonso X el Sabio, Madrid. En cours.</p>
+          </li>
+        </ol>
+
+        <h3 class="sub">Technologies</h3>
+        <div class="tech">
+          <div><p>Langages</p><ul class="stack"><li>TypeScript</li><li>JavaScript</li><li>Kotlin</li><li>Java</li></ul></div>
+          <div><p>Web et mobile</p><ul class="stack"><li>HTML</li><li>CSS</li><li>Vite</li><li>Capacitor</li><li>Android</li><li>Bootstrap</li><li>WordPress</li></ul></div>
+          <div><p>Données</p><ul class="stack"><li>Python</li><li>R</li><li>Power BI</li><li>SQL</li></ul></div>
+          <div><p>Infrastructure</p><ul class="stack"><li>Cloudflare</li><li>GitHub Actions</li><li>N8N</li><li>Postman</li></ul></div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contacto" class="plain contact" data-file="contact.md">
+        <h2>Parlons-en</h2>
+        <p class="lead">Je recherche des opportunités en tant que développeur logiciel. Le plus simple est de m’écrire par e-mail.</p>
+        <div class="contact-row">
+          <a class="mail" href="mailto:gacif068@gmail.com">gacif068@gmail.com</a>
+          <button class="btn" type="button" data-copy="gacif068@gmail.com">Copier l’e-mail</button>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="/Gonzalo-Gacimartin-CV-FR.pdf" download>Télécharger le CV (PDF)</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Barre d’état -->
+  <footer class="statusbar">
+    <span class="branch">main</span>
+    <span id="status-file">readme.md</span>
+    <span class="grow"></span>
+    <a href="https://github.com/gaci06/portfolio" target="_blank" rel="noopener">Code source du site</a>
+    <span>HTML, CSS et JS sans dépendances</span>
+  </footer>
+
+  <!-- Palette de commandes -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Aller à" hidden>
+    <div class="palette-box">
+      <input id="palette-input" type="text" placeholder="Tapez une section ou une action" autocomplete="off" aria-controls="palette-list">
+      <ul id="palette-list" role="listbox"></ul>
+      <p class="palette-help"><kbd>↑</kbd><kbd>↓</kbd> naviguer, <kbd>Entrée</kbd> ouvrir, <kbd>Échap</kbd> fermer</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/main.js"></script>
+</body>
+</html>

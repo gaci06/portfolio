@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gonzalo Gacimartin, web and Android developer</title>
+  <meta name="description" content="Portfolio of Gonzalo Gacimartin, web and Android developer in Madrid: AEAB (football statistics), a personal dashboard for Android and a chess analyzer powered by Stockfish.">
+  <link rel="canonical" href="https://gonzalogacimartin.dev/en/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="https://gonzalogacimartin.dev/">
+  <link rel="alternate" hreflang="en" href="https://gonzalogacimartin.dev/en/">
+  <link rel="alternate" hreflang="fr" href="https://gonzalogacimartin.dev/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://gonzalogacimartin.dev/">
+  <meta name="author" content="Gonzalo Gacimartin">
+
+  <!-- Link preview (LinkedIn, WhatsApp, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Gonzalo Gacimartin">
+  <meta property="og:url" content="https://gonzalogacimartin.dev/en/">
+  <meta property="og:title" content="Gonzalo Gacimartin, web and Android developer">
+  <meta property="og:description" content="Web and Android apps I use and maintain every day: AEAB, a personal dashboard and a chess analyzer with a live demo.">
+  <meta property="og:image" content="https://gonzalogacimartin.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gonzalo Gacimartin, web and Android developer in Madrid, with screenshots of the chess analyzer and the personal dashboard">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured data: who owns this site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gonzalo Gacimartin",
+    "url": "https://gonzalogacimartin.dev/en/",
+    "image": "https://gonzalogacimartin.dev/og-image.png",
+    "jobTitle": "Web and Android developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Alfonso X el Sabio University" },
+    "knowsAbout": ["Web development", "Android", "TypeScript", "JavaScript", "Kotlin", "Python", "R", "Power BI", "SQL", "Cloudflare", "Artificial intelligence"],
+    "sameAs": [
+      "https://github.com/gaci06",
+      "https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/"
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#11151d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64fde721ed7e4ecd860613dc866c1ffe"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a class="skip" href="#contenido">Skip to content</a>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button class="menu-btn" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="logo" href="#inicio">gaci06</a>
+    <nav class="crumbs" aria-label="Location">
+      <span>portfolio</span><span class="sep">/</span><span id="crumb">readme.md</span>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <a href="/" hreflang="es" lang="es" title="Español">ES</a>
+      <a href="/en/" hreflang="en" lang="en" title="English" aria-current="page">EN</a>
+      <a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a>
+    </nav>
+    <button class="palette-btn" id="palette-btn" aria-haspopup="dialog">
+      <span>Go to…</span><kbd>Ctrl</kbd><kbd>K</kbd>
+    </button>
+  </header>
+
+  <div class="layout">
+    <!-- Explorer -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigation">
+      <p class="tree-title">Explorer</p>
+      <ul class="tree">
+        <li><a href="#inicio" data-section="inicio"><span class="ico">#</span>readme.md</a></li>
+        <li class="folder">
+          <span class="folder-name">projects/</span>
+          <ul>
+            <li><a href="#aeab" data-section="aeab" style="--c: var(--aeab)"><span class="dot"></span>aeab</a></li>
+            <li><a href="#panel" data-section="panel" style="--c: var(--panel)"><span class="dot"></span>personal-dashboard</a></li>
+            <li><a href="#analizador" data-section="analizador" style="--c: var(--chess)"><span class="dot"></span>chess-analyzer</a></li>
+          </ul>
+        </li>
+        <li><a href="#experiencia" data-section="experiencia"><span class="ico">~</span>experience.md</a></li>
+        <li><a href="#contacto" data-section="contacto"><span class="ico">@</span>contact.md</a></li>
+      </ul>
+      <div class="side-links">
+        <a href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <main id="contenido">
+      <!-- ============ HOME ============ -->
+      <section id="inicio" class="hero" data-file="readme.md">
+        <p class="prompt"><span class="ps">~/gaci06</span> <span class="cmd" id="typed">cat readme.md</span><span class="caret" aria-hidden="true"></span></p>
+        <h1>Gonzalo Gacimartin</h1>
+        <p class="role">Software developer · web and Android · Madrid</p>
+        <p class="lead">
+          I build tools I actually use: the app that tracks my football team’s statistics,
+          the one that organises my day and my money, and an analyzer to improve my chess games.
+          I’m studying for a Bachelor’s degree in Computing and Artificial Intelligence at Alfonso X el Sabio University.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#aeab">See projects</a>
+          <a class="btn" href="https://analizador-ajedrez-69s.pages.dev/" target="_blank" rel="noopener">Try a demo</a>
+          <a class="btn ghost" href="#contacto">Contact</a>
+          <a class="btn ghost" href="/Gonzalo-Gacimartin-CV-EN.pdf" download>Download CV</a>
+        </div>
+
+        <ul class="index" aria-label="Projects">
+          <li style="--c: var(--aeab)">
+            <a href="#aeab"><span class="dot"></span><strong>AEAB</strong><span>Football statistics, web and Android, in use</span></a>
+          </li>
+          <li style="--c: var(--panel)">
+            <a href="#panel"><span class="dot"></span><strong>Personal dashboard</strong><span>Calendar and money, native Android, in use</span></a>
+          </li>
+          <li style="--c: var(--chess)">
+            <a href="#analizador"><span class="dot"></span><strong>Chess analyzer</strong><span>Chess.com and Stockfish, public demo</span></a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ AEAB ============ -->
+      <section id="aeab" class="project" data-file="projects/aeab" style="--c: var(--aeab)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Web PWA and Android app, in production</p>
+            <h2>AEAB</h2>
+          </div>
+          <p class="p-status">Private code: it holds the team’s real data. Happy to walk through it in an interview.</p>
+        </header>
+
+        <p class="p-summary">
+          I use it to run the statistics and squad call-ups for my 7-a-side football team. During the match I log the data live
+          on my phone, offline; afterwards I sync it to a website used by players, coaches and fans.
+        </p>
+
+        <div class="p-grid">
+          <dl class="features">
+            <div><dt>Live tracking</dt><dd>Line-up, substitutions, minutes played, goals, key passes, recoveries, penalties and corners.</dd></div>
+            <div><dt>Custom metrics</dt><dd>A per-player efficiency score, adjusted for position, that feeds the rankings and the probability of starting.</dd></div>
+            <div><dt>“Ideal 7”</dt><dd>Tries several formations and picks the best one based on player efficiency.</dd></div>
+            <div><dt>Roles</dt><dd>Admin, coach, player and fan, each with its own view and permissions.</dd></div>
+            <div><dt>Fans</dt><dd>Favourite players, a matchday “beers” of support and a team photo gallery.</dd></div>
+          </dl>
+          <figure class="shot">
+            <img src="/img/aeab-7-ideal-futbol.webp" width="625" height="468" loading="lazy" decoding="async"
+                 alt="AEAB “ideal 7” screen: a 7-a-side line-up in a 2-4 formation with each player’s efficiency and position">
+            <figcaption>The “ideal 7” picks the best formation based on season efficiency. Names changed.</figcaption>
+          </figure>
+        </div>
+
+        <div class="arch" aria-label="AEAB architecture">
+          <p class="arch-title">How it’s built</p>
+          <div class="arch-flow">
+            <div class="node"><strong>Android app</strong><span>Capacitor + Vite</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node"><strong>Offline data</strong><span>Dexie / IndexedDB</span></div>
+            <div class="edge" aria-hidden="true"><em>sync</em></div>
+            <div class="node"><strong>API</strong><span>Cloudflare Pages Functions</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node split"><strong>D1</strong><span>SQL with migrations</span><strong>R2</strong><span>photos</span></div>
+          </div>
+          <div class="arch-foot">
+            <span><strong>Installable web PWA</strong>, same JavaScript code</span>
+            <span><strong>Google Sign-In</strong> for accounts</span>
+            <span><strong>GitHub Actions</strong> runs the tests on every push and updates the league every week</span>
+          </div>
+        </div>
+
+        <ul class="stack">
+          <li>JavaScript</li><li>Vite</li><li>Capacitor</li><li>IndexedDB</li><li>Cloudflare Pages Functions</li><li>D1</li><li>R2</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <!-- ============ PANEL ============ -->
+      <section id="panel" class="project" data-file="projects/personal-dashboard" style="--c: var(--panel)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Native Android app, daily use</p>
+            <h2>Personal dashboard</h2>
+          </div>
+          <p class="p-status">Private code: it stores my personal data. Screenshots use made-up data.</p>
+        </header>
+
+        <p class="p-summary">
+          An app with a widget that brings appointments, tasks and money together on one screen. I built it because no calendar
+          or budgeting app handled my fixed schedule or a budget that runs from one payday to the next.
+        </p>
+
+        <div class="p-grid phone">
+          <dl class="features">
+            <div><dt>Calendar</dt><dd>Recurring appointments that can be skipped for a day or a week, date-range pauses, reminders and a morning summary.</dd></div>
+            <div><dt>Money</dt><dd>Automatic fixed expenses, a spending limit per pay period and a dated savings goal.</dd></div>
+            <div><dt>Widget</dt><dd>Today’s and tomorrow’s appointments and the month’s spending on the home screen.</dd></div>
+            <div><dt>Extras</dt><dd>Sleep log, important emails picked up from notifications and a weekly gym planner.</dd></div>
+            <div><dt>Quality</dt><dd>Date and budget logic lives in pure functions with unit tests; GitHub Actions runs them on every push.</dd></div>
+          </dl>
+          <figure class="shot duo">
+            <div class="duo-imgs">
+              <img src="/img/panel-personal-hoy.webp" width="630" height="1310" loading="lazy" decoding="async"
+                   alt="“Your day” screen of the personal dashboard on Android: today’s and tomorrow’s appointments, upcoming tasks and money left in the pay period">
+              <img src="/img/panel-personal-calendario.webp" width="1057" height="1560" loading="lazy" decoding="async"
+                   alt="Monthly calendar view of the personal dashboard with recurring gym sessions, classes and matches">
+            </div>
+            <figcaption>Daily summary and monthly calendar. Amounts and appointments changed.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="stack">
+          <li>Kotlin</li><li>Android</li><li>Widgets</li><li>Unit tests</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <!-- ============ CHESS ANALYZER ============ -->
+      <section id="analizador" class="project" data-file="projects/chess-analyzer" style="--c: var(--chess)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Web, open source (GPL-3.0)</p>
+            <h2>Chess analyzer</h2>
+          </div>
+          <div class="p-links">
+            <a class="btn primary" href="https://analizador-ajedrez-69s.pages.dev/" target="_blank" rel="noopener">Open the demo</a>
+            <a class="btn" href="https://github.com/gaci06/analizador-ajedrez" target="_blank" rel="noopener">View the code</a>
+          </div>
+        </header>
+
+        <p class="p-summary">
+          Downloads your Chess.com games, analyzes them with Stockfish right in the browser and trains you on the positions
+          where you went wrong.
+        </p>
+
+        <form class="try" action="https://analizador-ajedrez-69s.pages.dev/" method="get" target="_blank">
+          <label for="chess-user">Try it with your games</label>
+          <div class="try-row">
+            <span class="try-prefix" aria-hidden="true">chess.com/member/</span>
+            <input id="chess-user" name="user" type="text" placeholder="your_username" autocomplete="off" spellcheck="false" required>
+            <button class="btn primary" type="submit">Analyze</button>
+          </div>
+          <p class="try-hint">The demo opens with your games loaded (interface in Spanish). You can also upload or paste a PGN.</p>
+        </form>
+
+        <div class="p-grid">
+          <dl class="features">
+            <div><dt>Viewer</dt><dd>Board, evaluation bar and a graph of the whole game.</dd></div>
+            <div><dt>Mistakes</dt><dd>Flags inaccuracies and blunders by how much the win probability drops, shows the best move and works out what kind of mistake it was.</dd></div>
+            <div><dt>Statistics</dt><dd>Mistakes by game phase and clock time, wasted advantages, comebacks and openings by colour.</dd></div>
+            <div><dt>Training</dt><dd>Puzzles built from your own mistakes, validated with Stockfish and retired once you master them.</dd></div>
+            <div><dt>Under the hood</dt><dd>Stockfish in WebAssembly inside a Web Worker (UCI protocol), a proxy to the Chess.com API and analysis cached in the browser.</dd></div>
+          </dl>
+          <figure class="shot">
+            <img src="/img/analizador-ajedrez-partida.webp" width="1110" height="965" loading="lazy" decoding="async"
+                 alt="Chess analyzer showing a Chess.com rapid game with the board, the Stockfish evaluation, each player’s mistake count and the game graph">
+            <figcaption>A real game analyzed at depth 12: each side’s mistakes and the evaluation graph.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="stack">
+          <li>TypeScript</li><li>Vite</li><li>Stockfish (WASM)</li><li>chess.js</li><li>Web Workers</li><li>Cloudflare Pages</li>
+        </ul>
+      </section>
+
+      <!-- ============ EXPERIENCE ============ -->
+      <section id="experiencia" class="plain" data-file="experience.md">
+        <h2>Experience and education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">Sep 2023 – Jun 2025</p>
+            <h3>Higher Vocational Diploma in Web Application Development</h3>
+            <p>CEU San Pablo, Madrid. Full-stack web development.</p>
+          </li>
+          <li>
+            <p class="when">Feb – Jul 2025 · internship (Feb–May), then contract (Jun–Jul)</p>
+            <h3>Web developer · Grupo Oro</h3>
+            <p>Websites with WordPress and Elementor, and N8N automations: AI agents and API integrations.</p>
+          </li>
+          <li class="now">
+            <p class="when">Sep 2025 – present</p>
+            <h3>Bachelor’s degree in Computing and Artificial Intelligence</h3>
+            <p>Alfonso X el Sabio University, Madrid. In progress.</p>
+          </li>
+        </ol>
+
+        <h3 class="sub">Technologies</h3>
+        <div class="tech">
+          <div><p>Languages</p><ul class="stack"><li>TypeScript</li><li>JavaScript</li><li>Kotlin</li><li>Java</li></ul></div>
+          <div><p>Web and mobile</p><ul class="stack"><li>HTML</li><li>CSS</li><li>Vite</li><li>Capacitor</li><li>Android</li><li>Bootstrap</li><li>WordPress</li></ul></div>
+          <div><p>Data</p><ul class="stack"><li>Python</li><li>R</li><li>Power BI</li><li>SQL</li></ul></div>
+          <div><p>Infrastructure</p><ul class="stack"><li>Cloudflare</li><li>GitHub Actions</li><li>N8N</li><li>Postman</li></ul></div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contacto" class="plain contact" data-file="contact.md">
+        <h2>Let’s talk</h2>
+        <p class="lead">I’m looking for opportunities as a software developer. Email is the best way to reach me.</p>
+        <div class="contact-row">
+          <a class="mail" href="mailto:gacif068@gmail.com">gacif068@gmail.com</a>
+          <button class="btn" type="button" data-copy="gacif068@gmail.com">Copy email</button>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/gaci06" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="/Gonzalo-Gacimartin-CV-EN.pdf" download>Download CV (PDF)</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Status bar -->
+  <footer class="statusbar">
+    <span class="branch">main</span>
+    <span id="status-file">readme.md</span>
+    <span class="grow"></span>
+    <a href="https://github.com/gaci06/portfolio" target="_blank" rel="noopener">Source code of this site</a>
+    <span>HTML, CSS and JS, no dependencies</span>
+  </footer>
+
+  <!-- Command palette -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Go to" hidden>
+    <div class="palette-box">
+      <input id="palette-input" type="text" placeholder="Type a section or an action" autocomplete="off" aria-controls="palette-list">
+      <ul id="palette-list" role="listbox"></ul>
+      <p class="palette-help"><kbd>↑</kbd><kbd>↓</kbd> move, <kbd>Enter</kbd> open, <kbd>Esc</kbd> close</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/main.js"></script>
+</body>
+</html>

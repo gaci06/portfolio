@@ -65,6 +65,12 @@ kbd {
 }
 .palette-btn span { margin-right: 8px; }
 .palette-btn:hover { color: var(--text); border-color: var(--faint); }
+/* Selector de idioma */
+.lang { margin-left: auto; display: flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-2); }
+.lang a { font: 500 12px var(--mono); color: var(--faint); text-decoration: none; padding: 3px 7px; border-radius: 5px; }
+.lang a:hover { color: var(--text); }
+.lang a[aria-current="page"] { color: var(--text); background: var(--bg-3); }
+.lang + .palette-btn { margin-left: 0; }
 .menu-btn { display: none; }
 
 /* ===== Disposición ===== */
