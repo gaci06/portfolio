@@ -2,7 +2,7 @@
   // Sitio estático servido como Worker de Cloudflare
   "name": "portfolio",
   "compatibility_date": "2025-09-01",
-  "workers_dev": true,
+  "workers_dev": false,
   // Dominio propio: Cloudflare crea el DNS y el certificado al desplegar
   "routes": [
     { "pattern": "gonzalogacimartin.dev", "custom_domain": true },
