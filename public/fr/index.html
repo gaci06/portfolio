@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gonzalo Gacimartin, développeur web et Android</title>
-  <meta name="description" content="Portfolio de Gonzalo Gacimartin, développeur web et Android à Madrid : AEAB (statistiques de football), un tableau de bord personnel pour Android et un analyseur d’échecs avec Stockfish.">
+  <meta name="description" content="Portfolio de Gonzalo Gacimartin, développeur web et Android à Madrid : AEAB (statistiques de football), un tableau de bord personnel pour Android, un analyseur d’échecs avec Stockfish et un bot d’échecs à réseau de neurones (Keras).">
   <link rel="canonical" href="https://gonzalogacimartin.dev/fr/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="es" href="https://gonzalogacimartin.dev/">
@@ -19,7 +19,7 @@
   <meta property="og:site_name" content="Gonzalo Gacimartin">
   <meta property="og:url" content="https://gonzalogacimartin.dev/fr/">
   <meta property="og:title" content="Gonzalo Gacimartin, développeur web et Android">
-  <meta property="og:description" content="Des applications web et Android que j’utilise et maintiens au quotidien : AEAB, un tableau de bord personnel et un analyseur d’échecs avec démo.">
+  <meta property="og:description" content="Des applications web et Android que j’utilise et maintiens au quotidien (AEAB, un tableau de bord personnel et un analyseur d’échecs avec démo) et un bot d’échecs à réseau de neurones.">
   <meta property="og:image" content="https://gonzalogacimartin.dev/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -37,7 +37,7 @@
     "jobTitle": "Développeur web et Android",
     "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Université Alfonso X el Sabio" },
-    "knowsAbout": ["Développement web", "Android", "TypeScript", "JavaScript", "Kotlin", "Python", "R", "Power BI", "SQL", "Cloudflare", "Intelligence artificielle"],
+    "knowsAbout": ["Développement web", "Android", "TypeScript", "JavaScript", "Kotlin", "Python", "R", "Power BI", "SQL", "Cloudflare", "Intelligence artificielle", "Machine learning", "Keras"],
     "sameAs": [
       "https://github.com/gaci06",
       "https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/"
@@ -45,9 +45,7 @@
   }
   </script>
   <meta name="theme-color" content="#11151d">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64fde721ed7e4ecd860613dc866c1ffe"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -85,6 +83,7 @@
             <li><a href="#aeab" data-section="aeab" style="--c: var(--aeab)"><span class="dot"></span>aeab</a></li>
             <li><a href="#panel" data-section="panel" style="--c: var(--panel)"><span class="dot"></span>tableau-de-bord</a></li>
             <li><a href="#analizador" data-section="analizador" style="--c: var(--chess)"><span class="dot"></span>analyseur-echecs</a></li>
+            <li><a href="#bot" data-section="bot" style="--c: var(--ml)"><span class="dot"></span>bot-echecs-ml</a></li>
           </ul>
         </li>
         <li><a href="#experiencia" data-section="experiencia"><span class="ico">~</span>experience.md</a></li>
@@ -102,10 +101,10 @@
       <section id="inicio" class="hero" data-file="readme.md">
         <p class="prompt"><span class="ps">~/gaci06</span> <span class="cmd" id="typed">cat readme.md</span><span class="caret" aria-hidden="true"></span></p>
         <h1>Gonzalo Gacimartin</h1>
-        <p class="role">Développeur logiciel · web et Android · Madrid</p>
+        <p class="role">Développeur web et Android · Madrid</p>
         <p class="lead">
           Je crée des outils que j’utilise vraiment : l’application qui gère les statistiques de mon équipe de football,
-          celle qui organise mes journées et mon budget, et un analyseur pour progresser aux échecs.
+          celle qui organise mes journées et mon budget, et un analyseur pour progresser aux échecs. J’apprends aussi le machine learning avec des projets mesurables, comme un bot d’échecs à réseau de neurones.
           J’étudie l’informatique et l’intelligence artificielle (licence) à l’Université Alfonso X el Sabio.
         </p>
         <div class="actions">
@@ -124,6 +123,9 @@
           </li>
           <li style="--c: var(--chess)">
             <a href="#analizador"><span class="dot"></span><strong>Analyseur d’échecs</strong><span>Chess.com et Stockfish, démo publique</span></a>
+          </li>
+          <li style="--c: var(--ml)">
+            <a href="#bot"><span class="dot"></span><strong>Bot d’échecs IA</strong><span>Machine learning en Python, résultats mesurés</span></a>
           </li>
         </ul>
       </section>
@@ -268,6 +270,63 @@
         </ul>
       </section>
 
+      <!-- ============ BOT ML ============ -->
+      <section id="bot" class="project" data-file="projets/bot-echecs-ml" style="--c: var(--ml)">
+        <header class="p-head">
+          <div>
+            <p class="p-kind">Python et machine learning, code public</p>
+            <h2>Bot d’échecs à réseau de neurones</h2>
+          </div>
+          <div class="p-links">
+            <a class="btn primary" href="https://github.com/gaci06/bot-ajedrez-ml" target="_blank" rel="noopener">Voir le code</a>
+          </div>
+        </header>
+
+        <p class="p-summary">
+          Un réseau de neurones Keras apprend à évaluer des positions à partir de 600&nbsp;000 évaluations de Stockfish, et un bot s’en sert
+          pour choisir ses coups. Je l’ai fait pour mener un projet de machine learning de bout en bout et mesurer chaque étape face à une
+          référence simple&nbsp;: compter le matériel.
+        </p>
+
+        <div class="p-grid">
+          <dl class="features">
+            <div><dt>Données</dt><dd>Lit la base ouverte d’évaluations de Lichess pendant son téléchargement, garde celles de profondeur 20 ou plus et convertit chaque évaluation en probabilité de gain.</dd></div>
+            <div><dt>Analyse</dt><dd>L’analyse exploratoire a montré que le matériel explique peu (corrélation 0,33)&nbsp;: le réseau est donc entraîné sur des positions calmes, sans mat.</dd></div>
+            <div><dt>Réseau</dt><dd>773 entrées (pièces, trait et roques) → 256 → 64 → 1, avec dropout et L2. Chaque position est aussi ajoutée couleurs inversées&nbsp;: deux fois plus de données sans rien inventer.</dd></div>
+            <div><dt>Bot</dt><dd>Negamax avec élagage alpha-bêta et recherche de captures en fin de calcul. Le réseau tourne en NumPy et la première couche n’additionne que les entrées actives, l’idée des réseaux NNUE de Stockfish.</dd></div>
+            <div><dt>Méthode</dt><dd>Découpage par hachage de la position pour ne jamais tester sur des données vues, graine fixe et tests. J’ai corrigé une métrique qui favorisait la référence et documenté le changement.</dd></div>
+          </dl>
+          <figure class="results">
+            <table>
+              <caption>Réseau face au simple comptage du matériel, sur des positions jamais vues</caption>
+              <tbody>
+                <tr><th scope="row">Erreur quadratique moyenne</th><td><strong>−33&nbsp;%</strong><span>0,0170 contre 0,0252</span></td></tr>
+                <tr><th scope="row">Corrélation à matériel égal</th><td><strong>0,51</strong><span>compter les pièces n’apporte rien ici</span></td></tr>
+                <tr><th scope="row">100 parties avec la même recherche</th><td><strong>+147 Elo</strong><span>IC à 95&nbsp;%&nbsp;: de +78 à +230</span></td></tr>
+              </tbody>
+            </table>
+            <figcaption>Elo relatif à un bot qui ne compte que le matériel, pas un classement Lichess ou Chess.com.</figcaption>
+          </figure>
+        </div>
+
+        <div class="arch" aria-label="Fonctionnement du bot d’échecs">
+          <p class="arch-title">Des données au coup joué</p>
+          <div class="arch-flow">
+            <div class="node"><strong>Évaluations Lichess</strong><span>Stockfish, profondeur ≥ 20</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node"><strong>Nettoyage et analyse</strong><span>positions calmes, sans mat</span></div>
+            <div class="edge" aria-hidden="true"><em>entraîne</em></div>
+            <div class="node"><strong>Réseau Keras</strong><span>773 → 256 → 64 → 1</span></div>
+            <div class="edge" aria-hidden="true"></div>
+            <div class="node"><strong>Bot</strong><span>negamax, élagage alpha-bêta</span></div>
+          </div>
+        </div>
+
+        <ul class="stack">
+          <li>Python</li><li>Keras</li><li>TensorFlow</li><li>NumPy</li><li>python-chess</li><li>Matplotlib</li><li>unittest</li>
+        </ul>
+      </section>
+
       <!-- ============ EXPÉRIENCE ============ -->
       <section id="experiencia" class="plain" data-file="experience.md">
         <h2>Expérience et formation</h2>
@@ -293,7 +352,7 @@
         <div class="tech">
           <div><p>Langages</p><ul class="stack"><li>TypeScript</li><li>JavaScript</li><li>Kotlin</li><li>Java</li></ul></div>
           <div><p>Web et mobile</p><ul class="stack"><li>HTML</li><li>CSS</li><li>Vite</li><li>Capacitor</li><li>Android</li><li>Bootstrap</li><li>WordPress</li></ul></div>
-          <div><p>Données</p><ul class="stack"><li>Python</li><li>R</li><li>Power BI</li><li>SQL</li></ul></div>
+          <div><p>Données et IA</p><ul class="stack"><li>Python</li><li>Keras</li><li>TensorFlow</li><li>NumPy</li><li>R</li><li>Power BI</li><li>SQL</li></ul></div>
           <div><p>Infrastructure</p><ul class="stack"><li>Cloudflare</li><li>GitHub Actions</li><li>N8N</li><li>Postman</li></ul></div>
         </div>
       </section>
@@ -301,7 +360,7 @@
       <!-- ============ CONTACT ============ -->
       <section id="contacto" class="plain contact" data-file="contact.md">
         <h2>Parlons-en</h2>
-        <p class="lead">Je recherche des opportunités en tant que développeur logiciel. Le plus simple est de m’écrire par e-mail.</p>
+        <p class="lead">Je recherche des opportunités en tant que développeur web et Android. Le plus simple est de m’écrire par e-mail.</p>
         <div class="contact-row">
           <a class="mail" href="mailto:gacif068@gmail.com">gacif068@gmail.com</a>
           <button class="btn" type="button" data-copy="gacif068@gmail.com">Copier l’e-mail</button>

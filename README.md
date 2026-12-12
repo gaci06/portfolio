@@ -2,16 +2,9 @@
 
 Sitio estático en HTML, CSS y JavaScript, sin dependencias ni paso de compilación.
 
-## Qué falta por completar (busca `TODO` en index.html)
+## Qué hay
 
-1. **Stack de AEAB**: cambia la etiqueta `[stack]` por las tecnologías reales.
-2. **Capturas** en `public/img/`, con **datos inventados** (ni nombres reales del equipo ni tus cuentas):
-   - `img/aeab.png`: rankings o «7 ideal» de AEAB
-   - `img/panel.png`: pantalla Hoy del Panel (formato vertical de móvil)
-   - `img/ajedrez.png`: el analizador con una partida
-   Dentro de cada `<figure class="shot">`, pon `<img src="img/xxx.png" alt="...">`.
-3. **Email y LinkedIn** en la sección Contacto.
-4. (Opcional) **Demo del analizador**: si lo despliegas, añade el enlace.
+Web en español, inglés y francés (`/`, `/en/`, `/fr/`) con cuatro proyectos: AEAB, Panel personal, analizador de ajedrez y bot de ajedrez con red neuronal. Incluye el CV en PDF en cada idioma, sitemap, datos estructurados y vista previa al compartir. Publicada en https://gonzalogacimartin.dev
 
 ## Verlo en local
 
