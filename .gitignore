@@ -1,0 +1,3 @@
+# Archivos locales de wrangler (caché de la cuenta y la base de datos D1 de pruebas)
+.wrangler/
+node_modules/

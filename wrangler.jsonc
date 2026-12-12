@@ -1,14 +1,32 @@
 {
-  // Sitio estático servido como Worker de Cloudflare
-  "name": "portfolio",
-  "compatibility_date": "2025-09-01",
-  "workers_dev": false,
-  // Dominio propio: Cloudflare crea el DNS y el certificado al desplegar
-  "routes": [
-    { "pattern": "gonzalogacimartin.dev", "custom_domain": true },
-    { "pattern": "www.gonzalogacimartin.dev", "custom_domain": true }
-  ],
-  "assets": {
-    "directory": "./public"
-  }
+	// Web estática (public/) más un Worker pequeño para guardar las partidas del bot
+	"name": "portfolio",
+	"main": "src/worker.js",
+	"compatibility_date": "2025-09-01",
+	"workers_dev": false,
+	// Dominio propio: Cloudflare crea el DNS y el certificado al desplegar
+	"routes": [
+		{
+			"pattern": "gonzalogacimartin.dev",
+			"custom_domain": true
+		},
+		{
+			"pattern": "www.gonzalogacimartin.dev",
+			"custom_domain": true
+		}
+	],
+	// Los archivos de public/ se sirven directamente; el Worker solo recibe lo demás (/api/partida)
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS"
+	},
+	// Base de datos de las partidas. El ID sale de: npx wrangler d1 create portfolio-bot
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "portfolio-bot",
+			"database_id": "a3d5ed00-f632-499c-bee2-ccc1c05aadc9",
+			"migrations_dir": "migrations"
+		}
+	]
 }

@@ -201,6 +201,17 @@ main > section:last-child { border-bottom: 0; }
 }
 
 /* Arquitectura (AEAB) */
+/* Reto del bot de ajedrez */
+.challenge {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px;
+  margin-top: 28px; padding: 18px 22px; max-width: 900px;
+  border: 1px solid color-mix(in srgb, var(--c) 55%, var(--line)); border-radius: 12px;
+  background: color-mix(in srgb, var(--c) 10%, var(--bg-2));
+}
+.challenge p { flex: 1 1 320px; }
+.challenge strong { display: block; font-size: 20px; font-weight: 600; }
+.challenge span { color: var(--muted); font-size: 15px; }
+
 /* Tabla de resultados (bot de ajedrez) */
 .results { border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); overflow: hidden; }
 .results table { width: 100%; border-collapse: collapse; }

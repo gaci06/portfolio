@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Puedes ganarle a mi bot de ajedrez? · Gonzalo Gacimartin</title>
+  <meta name="description" content="Juega en el navegador contra un bot de ajedrez que evalúa las posiciones con una red neuronal entrenada con 600.000 evaluaciones de Stockfish.">
+  <link rel="canonical" href="https://gonzalogacimartin.dev/bot/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="author" content="Gonzalo Gacimartin">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gonzalogacimartin.dev/bot/">
+  <meta property="og:title" content="¿Puedes ganarle a mi bot de ajedrez?">
+  <meta property="og:description" content="Una red neuronal en Keras evalúa las posiciones y una búsqueda negamax con poda alfa-beta elige la jugada. Todo se ejecuta en tu navegador.">
+  <meta property="og:image" content="https://gonzalogacimartin.dev/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#11151d">
+  <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./bot.css">
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64fde721ed7e4ecd860613dc866c1ffe"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body class="botpage">
+  <header class="bp-top">
+    <a class="bp-back" id="volver" href="/">← <span>gonzalogacimartin.dev</span></a>
+    <nav class="lang" aria-label="Idioma" id="idiomas">
+      <a href="?lang=es" hreflang="es" lang="es" title="Español">ES</a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English">EN</a>
+      <a href="?lang=fr" hreflang="fr" lang="fr" title="Français">FR</a>
+    </nav>
+  </header>
+
+  <main class="bp">
+    <div class="bp-intro">
+      <p class="p-kind" data-t="kind">Python y machine learning, portado a JavaScript</p>
+      <h1 data-t="title">¿Puedes ganarle a mi bot?</h1>
+      <p class="bp-lead" data-t="lead">
+        Evalúa cada posición con una red neuronal entrenada con 600.000 evaluaciones de Stockfish y elige la jugada
+        con una búsqueda negamax con poda alfa-beta. Todo se ejecuta en tu navegador.
+      </p>
+    </div>
+
+    <div class="bp-game">
+      <div class="bp-boardwrap">
+        <div id="tablero" class="board" role="grid" aria-label="Tablero"></div>
+      </div>
+
+      <aside class="bp-panel">
+        <p id="estado" class="bp-status" role="status" aria-live="polite">Cargando la red neuronal…</p>
+
+        <div class="bp-controls">
+          <button class="btn primary" type="button" id="con-blancas" data-t="playWhite">Jugar con blancas</button>
+          <button class="btn" type="button" id="con-negras" data-t="playBlack">Jugar con negras</button>
+          <button class="btn ghost" type="button" id="deshacer" data-t="undo">Deshacer</button>
+        </div>
+
+        <dl class="bp-info">
+          <div><dt data-t="lastBot">Última jugada del bot</dt><dd id="ultima">—</dd></div>
+          <div><dt data-t="botView">Cómo ve la partida</dt><dd id="valoracion">—</dd></div>
+          <div><dt data-t="nodes">Posiciones analizadas</dt><dd id="nodos">—</dd></div>
+        </dl>
+
+        <ol id="jugadas" class="bp-moves" aria-label="Jugadas"></ol>
+
+        <p class="bp-note" data-t="note">
+          Busca a profundidad 2, como en las pruebas del proyecto: le saca unos 147 Elo a un bot que solo cuenta material,
+          pero no es un Elo de Lichess ni de Chess.com. Las promociones son siempre a dama.
+        </p>
+        <p class="bp-note" data-t="privacy">
+          Las partidas se guardan de forma anónima (solo las jugadas y el resultado, sin IP, cookies ni datos tuyos)
+          para estudiar dónde se equivoca el bot.
+        </p>
+        <div class="bp-links">
+          <a class="btn" href="https://github.com/gaci06/bot-ajedrez-ml" target="_blank" rel="noopener" data-t="code">Ver el código</a>
+          <a class="btn ghost" id="proyecto" href="/#bot" data-t="project">Cómo está hecho</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

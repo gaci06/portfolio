@@ -4,7 +4,7 @@ const T = {
   es: {
     copied: "Correo copiado", openNav: "Abrir navegación", closeNav: "Cerrar navegación",
     goTo: "ir a", project: "proyecto", action: "acción", link: "enlace", langK: "idioma",
-    home: "Inicio", aeab: "AEAB, estadísticas de fútbol", panel: "Panel personal", chess: "Analizador de ajedrez", bot: "Bot de ajedrez con red neuronal", botCode: "Ver el código del bot",
+    home: "Inicio", aeab: "AEAB, estadísticas de fútbol", panel: "Panel personal", chess: "Analizador de ajedrez", bot: "Bot de ajedrez con red neuronal", play: "Jugar contra el bot", botCode: "Ver el código del bot",
     exp: "Experiencia y formación", contact: "Contacto", demoK: "demo", demo: "Abrir la demo del analizador",
     copy: "Copiar correo", gh: "Abrir GitHub", li: "Abrir LinkedIn", code: "Ver el código del analizador", cv: "Descargar CV",
     empty: (q) => `No hay nada con «${q}». Prueba con «proyecto» o «contacto».`,
@@ -12,7 +12,7 @@ const T = {
   en: {
     copied: "Email copied", openNav: "Open navigation", closeNav: "Close navigation",
     goTo: "go to", project: "project", action: "action", link: "link", langK: "language",
-    home: "Home", aeab: "AEAB, football statistics", panel: "Personal dashboard", chess: "Chess analyzer", bot: "Neural network chess bot", botCode: "View the chess bot code",
+    home: "Home", aeab: "AEAB, football statistics", panel: "Personal dashboard", chess: "Chess analyzer", bot: "Neural network chess bot", play: "Play against the chess bot", botCode: "View the chess bot code",
     exp: "Experience and education", contact: "Contact", demoK: "demo", demo: "Open the analyzer demo",
     copy: "Copy email", gh: "Open GitHub", li: "Open LinkedIn", code: "View the analyzer code", cv: "Download CV",
     empty: (q) => `Nothing matches “${q}”. Try “project” or “contact”.`,
@@ -20,7 +20,7 @@ const T = {
   fr: {
     copied: "E-mail copié", openNav: "Ouvrir la navigation", closeNav: "Fermer la navigation",
     goTo: "aller à", project: "projet", action: "action", link: "lien", langK: "langue",
-    home: "Accueil", aeab: "AEAB, statistiques de football", panel: "Tableau de bord personnel", chess: "Analyseur d’échecs", bot: "Bot d’échecs à réseau de neurones", botCode: "Voir le code du bot",
+    home: "Accueil", aeab: "AEAB, statistiques de football", panel: "Tableau de bord personnel", chess: "Analyseur d’échecs", bot: "Bot d’échecs à réseau de neurones", play: "Jouer contre le bot", botCode: "Voir le code du bot",
     exp: "Expérience et formation", contact: "Contact", demoK: "démo", demo: "Ouvrir la démo de l’analyseur",
     copy: "Copier l’e-mail", gh: "Ouvrir GitHub", li: "Ouvrir LinkedIn", code: "Voir le code de l’analyseur", cv: "Télécharger le CV",
     empty: (q) => `Aucun résultat pour «\u00a0${q}\u00a0». Essayez «\u00a0projet\u00a0» ou «\u00a0contact\u00a0».`,
@@ -125,6 +125,7 @@ const commands = [
   { k: T.goTo, label: T.exp, run: go("experiencia") },
   { k: T.goTo, label: T.contact, run: go("contacto") },
   { k: T.demoK, label: T.demo, c: "var(--chess)", run: open("https://analizador-ajedrez-69s.pages.dev/") },
+  { k: T.demoK, label: T.play, c: "var(--ml)", run: () => { location.href = `/bot/?lang=${LANG}`; } },
   { k: T.action, label: T.copy, run: () => copy(EMAIL) },
   { k: T.action, label: T.cv, run: () => { location.href = CV; } },
   { k: T.link, label: T.gh, run: open("https://github.com/gaci06") },

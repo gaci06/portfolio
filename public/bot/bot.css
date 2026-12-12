@@ -1,0 +1,89 @@
+/* Página para jugar contra el bot. Usa los tokens y botones de /styles.css. */
+.botpage { --c: var(--ml); --light: #ece6d8; --dark: #9b8bcb; padding-bottom: 0; }
+
+.bp-top {
+  display: flex; align-items: center; gap: 16px;
+  height: var(--top); padding: 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+.bp-back { font: 500 14px var(--mono); color: var(--muted); text-decoration: none; }
+.bp-back:hover { color: var(--text); }
+
+.bp { max-width: 1120px; margin: 0 auto; padding-top: 40px; padding-bottom: 64px; }
+.bp-intro { max-width: var(--measure); }
+.bp-intro h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; }
+.bp-lead { margin-top: 12px; color: var(--muted); }
+
+.bp-game {
+  display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+  gap: 40px; margin-top: 32px; align-items: start;
+}
+
+/* ===== Tablero (el mismo planteamiento que el del analizador: HTML y CSS a partir de un FEN) ===== */
+.board {
+  display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(8, minmax(0, 1fr));
+  aspect-ratio: 1; container-type: inline-size; border-radius: 8px; overflow: hidden;
+  box-shadow: 0 10px 30px rgb(0 0 0 / .35);
+}
+.sq {
+  position: relative; display: grid; place-items: center; overflow: hidden; min-height: 0;
+  border: 0; padding: 0; font: inherit; cursor: default;
+}
+.sq.light { background: var(--light); }
+.sq.dark { background: var(--dark); }
+.board.mine .sq.own, .board.mine .sq.tgt { cursor: pointer; }
+.sq:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; border-radius: 0; z-index: 3; }
+.sq.last { box-shadow: inset 0 0 0 100vmax rgb(255 214 64 / .42); }
+.sq.sel { box-shadow: inset 0 0 0 100vmax rgb(79 168 255 / .45); }
+.sq.check { background-image: radial-gradient(circle, rgb(239 75 75 / .95) 0 32%, rgb(239 75 75 / .5) 55%, transparent 72%); }
+.sq.tgt::before {
+  content: ""; position: absolute; width: 28%; height: 28%; border-radius: 50%;
+  background: rgb(0 0 0 / .26); z-index: 2; pointer-events: none;
+}
+.sq.tgt.cap::before { width: 88%; height: 88%; background: none; border: 4px solid rgb(0 0 0 / .26); box-sizing: border-box; }
+/* La pieza mide en proporción al tablero (cqw = 1% del ancho del tablero) */
+.pc { font-size: 9.5cqw; line-height: 1; z-index: 1; user-select: none; pointer-events: none; }
+.pw { color: #fff; -webkit-text-stroke: 1.5px #222; paint-order: stroke fill; }
+.pb { color: #1b1b1b; }
+.rk, .fl {
+  position: absolute; font: 600 clamp(9px, 2cqw, 12px) var(--sans); opacity: .75; pointer-events: none;
+}
+.sq.light .rk, .sq.light .fl { color: #6b5ca0; }
+.sq.dark .rk, .sq.dark .fl { color: #f4f0e8; }
+.rk { top: 2px; left: 4px; }
+.fl { bottom: 1px; right: 4px; }
+
+/* ===== Panel ===== */
+.bp-panel { display: grid; gap: 20px; }
+.bp-status { font-size: 19px; font-weight: 500; min-height: 1.6em; }
+.bp-status.end { color: var(--c); }
+.bp-controls { display: flex; flex-wrap: wrap; gap: 10px; }
+.bp-controls .btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+.bp-info { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 10px; background: var(--bg-2); }
+.bp-info > div { padding: 12px 14px; }
+.bp-info > div + div { border-left: 1px solid var(--line); }
+.bp-info dt { font: 400 12px var(--mono); color: var(--muted); }
+.bp-info dd { margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.bp-moves {
+  display: grid; grid-template-columns: 3ch 1fr 1fr; gap: 2px 12px;
+  max-height: 210px; overflow-y: auto; padding: 12px 14px;
+  border: 1px solid var(--line); border-radius: 10px; font: 400 14px/1.6 var(--mono);
+}
+.bp-moves:empty { display: none; }
+.bp-moves li { display: contents; }
+.bp-moves .n { color: var(--faint); }
+
+.bp-note { font-size: 14px; line-height: 1.55; color: var(--muted); }
+.bp-links { display: flex; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 860px) {
+  .bp { padding-top: 28px; }
+  .bp-game { grid-template-columns: 1fr; gap: 24px; }
+  .bp-boardwrap { margin: 0 -8px; }
+}
+@media (max-width: 520px) {
+  .bp-info { grid-template-columns: 1fr; }
+  .bp-info > div + div { border-left: 0; border-top: 1px solid var(--line); }
+}
