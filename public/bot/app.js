@@ -2,7 +2,9 @@
 import { Chess } from "./vendor/chess.js";
 import { cargarRed, Buscador, MATE } from "./engine.js";
 
-// ===== Idioma: ?lang=es|en|fr o, si no viene, el del navegador =====
+// ===== Idioma: ?lang=es|en|fr; sin parámetro, español =====
+// No se usa el idioma del navegador: Google renderiza en inglés y la página indexada
+// (canónica /bot/, título y descripción en español) saldría con los textos mezclados.
 const TEXTOS = {
   es: {
     titlePage: "¿Puedes ganarle a mi bot de ajedrez? · Gonzalo Gacimartin",
@@ -69,8 +71,7 @@ const TEXTOS = {
   },
 };
 const pedido = new URLSearchParams(location.search).get("lang");
-const navegador = (navigator.language || "es").slice(0, 2);
-const LANG = TEXTOS[pedido] ? pedido : TEXTOS[navegador] ? navegador : "es";
+const LANG = TEXTOS[pedido] ? pedido : "es";
 const T = TEXTOS[LANG];
 
 document.documentElement.lang = LANG;
